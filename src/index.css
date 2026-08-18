@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn", "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Accessible High-Contrast Light Theme Overrides */
+.theme-light {
+  color-scheme: light;
+  
+  --color-slate-950: #ffffff; /* Clean page background */
+  --color-slate-900: #f8fafc; /* Card backgrounds */
+  --color-slate-850: #f1f5f9; /* Soft sections */
+  --color-slate-800: #cbd5e1; /* Solid accessible borders */
+  --color-slate-700: #94a3b8; /* Muted element borders */
+  
+  --color-slate-600: #475569; /* Secondary body text */
+  --color-slate-500: #334155; /* Interactive labels */
+  --color-slate-400: #1e293b; /* High contrast body text */
+  --color-slate-300: #0f172a; /* Display content headings */
+  --color-slate-200: #0f172a; /* Base dark headings */
+  --color-slate-100: #020617; /* Pure dark headings */
+  --color-slate-50: #020617;
+}
+
+.theme-light .text-white {
+  color: #0f172a !important;
+}
+
+.theme-light button.text-white,
+.theme-light a.text-white,
+.theme-light .bg-rose-600 .text-white,
+.theme-light .bg-emerald-600 .text-white,
+.theme-light .bg-indigo-600 .text-white,
+.theme-light .bg-rose-500 .text-white,
+.theme-light .bg-emerald-500 .text-white,
+.theme-light .bg-indigo-500 .text-white,
+.theme-light .bg-rose-950 .text-white,
+.theme-light .bg-rose-600,
+.theme-light .bg-rose-500,
+.theme-light .bg-emerald-600,
+.theme-light .bg-emerald-500,
+.theme-light .bg-indigo-600,
+.theme-light .bg-indigo-500 {
+  color: #ffffff !important;
+}
+
+.theme-light .bg-slate-900\/80 {
+  background-color: rgba(248, 250, 252, 0.9) !important;
+}
+
+.theme-light .bg-slate-950\/60 {
+  background-color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.theme-light .bg-slate-900\/30 {
+  background-color: rgba(241, 245, 249, 0.6) !important;
+}
+
+.theme-light .border-slate-850\/80 {
+  border-color: #cbd5e1 !important;
+}
+
+/* Custom Scrollbar Styles matching the Dark Theme */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(51, 65, 85, 0.8) rgba(15, 23, 42, 0.4);
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.4); /* Dark background matching the theme */
+  border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(51, 65, 85, 0.8); /* Slate-700/80 */
+  border-radius: 9999px;
+  border: 1px solid rgba(15, 23, 42, 0.2);
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(71, 85, 105, 1); /* Slate-600 */
+}
+
+/* Slide in from the right CSS transition/animation for the Radar chart container */
+@keyframes slideInFromRight {
+  0% {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-slide-in-right {
+  animation: slideInFromRight 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+

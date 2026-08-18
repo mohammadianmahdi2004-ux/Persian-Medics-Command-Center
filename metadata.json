@@ -1,0 +1,6 @@
+{
+  "name": "Persian Medics Command Center",
+  "description": "The elite AI-driven internal command center for the Persian Medics YouTube channel. Create, optimize, score, and analyze videos with specialized medical-grade algorithms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
